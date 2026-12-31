@@ -61,3 +61,7 @@ S['k-12']={bg:'corridor',on:[['k-v',50,96,86]]};S['p-1']={bg:'garden',on:[['scar
 Object.assign(UNIT.words,{curly1:w('curly'),straight1:w('straight'),lazy1:w('lazy')});
 const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-15).toFixed(2),k])});
 UNIT.games.song.lines=[L(['What',16.18],['are',16.58],['you',16.9],['wearing?',17.14]),L(['What',18.1],['are',18.42],['you',18.74],['wearing?',18.98]),L(['I’m',20.02],['wearing',20.34],['jeans',20.74,'jeans'],['and',21.14],['boots',21.3,'boots'],['today!',21.86]),L(['What',23.78],['are',24.18],['you',24.5],['wearing?',24.74]),L(['What',25.7],['are',26.1],['you',26.42],['wearing?',26.58]),L(['I’m',27.7],['wearing',27.94],['a',28.26],['jumper!',28.42,'jumper']),L(['Hip,',28.98],['hip,',29.46],['hooray!',30.26]),L(['Socks',31.3,'socks'],['on',31.86],['my',32.02],['feet',32.26]),L(['and',32.82],['a',32.98],['scarf',33.14,'scarf-red'],['on',33.7],['my',33.86],['nose!',34.1]),L(['Look',35.14],['at',35.38],['me',35.54],['now',35.78],['in',36.26],['my',36.58],['crazy,',36.9],['crazy',37.86],['clothes!',38.82])];}
+Object.assign(UNIT.scenes,{});
+
+
+UNIT.v='dba7d5';
